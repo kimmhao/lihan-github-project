@@ -1,0 +1,21 @@
+{
+  "name": "lihan-motion-portfolio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build --outDir dist/client --emptyOutDir && node worker/stage.js",
+    "preview": "vite preview",
+    "build:pages": "vite build --mode pages --outDir dist/pages && node scripts/check-pages.mjs",
+    "preview:pages": "vite preview --mode pages --outDir dist/pages --host 127.0.0.1"
+  },
+  "dependencies": {
+    "ogl": "^1.0.11",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}
